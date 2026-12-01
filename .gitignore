@@ -1,0 +1,22 @@
+# Ambientes virtuais e Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+
+# Banco de dados local (SQLite)
+db/
+*.db
+*.sqlite3
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
+
+.plano_de_estudo_e_implementa_o_agente_sdr.md
